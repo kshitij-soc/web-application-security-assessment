@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ZAP session artifacts (keep only the exported HTML report)
+*.zap
+*.session
+
+# Logs
+*.log
+
+# Archives / temp
+*.tmp
+*.bak
+*.zip
