@@ -16,7 +16,7 @@
 | **Environment** | Kali Linux VM → Docker (`localhost:3000`) |
 | **Primary tool** | OWASP ZAP 2.17.0 (spider + active scanner) |
 | **Methodology** | OWASP Testing Guide — recon, spider, active scan, manual verification, reporting |
-| **Deliverables** | This report, full PDF write-up, ZAP HTML report, evidence screenshots |
+| **Deliverables** | README case study, Security Assessment Report (PDF), architecture diagram, evidence screenshots |
 
 ---
 
@@ -118,7 +118,7 @@ If exploited on a production system handling real customer data, V-001 constitut
 
 - `docs/Security_Assessment_Report.pdf` — full findings write-up
 
-<img src="evidence/11_html_report_sql_injection_section.jpeg" width="800" alt="Generated ZAP HTML report showing the SQL Injection finding with OWASP, PCI DSS, and HIPAA tags">
+<img src="evidence/11_html_report_sql_injection_section.jpeg" width="800" alt="OWASP ZAP report excerpt showing the SQL Injection finding with OWASP, PCI DSS, and HIPAA tags">
 
 *V-001 as it appears in the generated ZAP report, tagged against OWASP 2021 A03, PCI DSS, and CWE-89.*
 
@@ -128,8 +128,8 @@ Black-box DAST against a single non-production lab target. No source code review
 
 ## Disclaimer
 
-Originally performed under NDA as part of an internship; all client- and institution-identifying details have been removed. Technical methodology, findings, and evidence are unchanged.
+This repository presents a sanitized public version of a web application security assessment. All client and organization identifiers have been removed while preserving the technical methodology, findings, and evidence.
 
 ## About the author
 
-**Kshitij Randhire** — building toward a SOC Analyst / Security Analyst role. This project reflects hands-on DAST tooling practice, manual verification discipline, and translating technical findings into risk language.
+**Kshitij Randhire** — aspiring SOC Analyst / Security Analyst with a focus on practical web application security assessments. This project reflects hands-on DAST tooling practice, manual verification discipline, and translating technical findings into risk language.
